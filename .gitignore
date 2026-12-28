@@ -1,0 +1,25 @@
+# macOS AppleDouble files (external drive artifacts)
+._*
+.DS_Store
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+
+# Env
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
